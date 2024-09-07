@@ -1,0 +1,140 @@
+commit aff389616c2a6fb8ddba3ab536d2b78d58bc6d15
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Feb 15 16:54:20 2015 +0100
+
+    * Sun Feb 15 2015 stephane de labrusse <stephdl@de-labrusse.fr> - 2.2-5
+    - Services with localhost access are now manageable
+    - Cosmetic changes in the Panel
+    - Optimisation of service2adjust in createlinks
+
+commit 022d85a85e32ce6f0ce7edb7e0f4f60769d91e1f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Feb 13 18:54:42 2015 +0100
+
+    work on panel
+
+commit 180e9444974369de89188d8d2a0e3aab66e503d3
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Feb 13 09:16:28 2015 +0100
+
+    * Wed Feb 13 2015 stephane de labrusse <stephdl@de-labrusse.fr> - 2.0-4
+    - New expand-template of service-expand with a link to bootstrap-console-save
+    - sigusr1 to httpd when service-expand is called
+
+commit 7a6f760ace46b00a43df7cdd220243ed24c0f0c2
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat May 31 07:02:29 2014 +0200
+
+    complete rewrite of expand-template
+
+commit 49ad0c58d74e095244125896c1e8aa7776f99783
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat May 31 06:47:03 2014 +0200
+
+    adjusted createlinks and unitialized variable
+
+commit 0f4b713b87972cb9d6495214e429a068be9e8727
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat May 31 05:50:06 2014 +0200
+
+    spec file modified
+
+commit 22c97a4335b4d019bde258bfc559addac1d4e344
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat May 31 05:49:18 2014 +0200
+
+    first commit to sme9-dev
+
+commit 7f90460ce1a2f1e4652bb9099dbc196cb1516bfe
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat May 31 03:50:32 2014 +0200
+
+    initial work on rebranding code with branch sme9_dev
+
+commit 7c03570435dce36de0792eda42b628d69497854d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 30 08:34:18 2014 +0200
+
+    start to rewrite a real createlinks, bis
+
+commit 098eea56f4d19f5c5e28d8522e1cab6d20fd8e15
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 30 08:23:56 2014 +0200
+
+    start to rewrite a real createlinks
+
+commit 21e275a0d77071279aa804fa103b778b6f78a3fd
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 30 03:56:50 2014 +0200
+
+    changed path of perl file
+
+commit c742637632d62d41a475bad12a4ced501bb21aa8
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 30 03:41:44 2014 +0200
+
+    changed path of template to be compatible with el6
+
+commit 5a46276a1a58ba0c37af9768896a6f8c6652c587
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed May 21 15:30:38 2014 +0200
+
+    new template adjusted
+
+commit f0c082dc79b22970e468ebeb634d0bcbc9b97c75
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed May 21 15:09:23 2014 +0200
+
+    change some old path to new location
+
+commit e0c16df0ad0012c7168a9b89ef21f701dc868f53
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed May 21 14:27:43 2014 +0200
+
+    * Wed May 21 2014 stephane de labrusse <stephdl@de-labrusse.fr> - 2.0-3
+    * adaptation to git use, creation of service2adjust by createlinks
+
+commit 5fc70438325278397a3d5f422068aef6e78b2b0d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Mar 31 19:12:06 2014 +0200
+
+    #modified:   smeserver-service_control.spec
+
+commit f1cb06a758a45db0bd517bdab960fee38196bea7
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Mar 31 18:33:32 2014 +0200
+
+    #renamed:    smeserver-service_control-2.0.spec -> smeserver-service_control.spec
+
+commit eac08ed6d4738621b6fcb1fee3d61186eaebe557
+Merge: dce7f2c 7738b1a
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Mar 29 20:24:58 2014 +0100
+
+    Merge branch 'master' of github.com:stephdl/smeserver-service_control
+
+commit dce7f2c0a71dc150883ae634c46343235d85391d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Mar 29 20:21:19 2014 +0100
+
+    added .gitignore to empty directory
+      new file:   root/etc/e-smith/events/service-access/services2adjust/.gitignore
+      new file:   root/etc/e-smith/events/service-one/services2adjust/.gitignore
+
+commit 378920333185b6f64c42962e6ded1c5ce8bacfaf
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Mar 29 20:03:31 2014 +0100
+
+    first commit to git
+
+commit 7738b1a90264844c4c578c11a8ef64e182988abd
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sat Mar 29 20:03:31 2014 +0100
+
+    first commit to git
+
+commit c98730325e68f87ed7ddbabea8a769f7ee1aac49
+Author: Stéphane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Mar 28 07:48:54 2014 -0700
+
+    Initial commit

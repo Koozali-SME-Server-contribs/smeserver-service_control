@@ -1,0 +1,129 @@
+<lexicon lang="da">
+    <entry>
+        <base>Configuration</base>
+        <trans>Opsætning</trans>
+    </entry>
+    <entry>        
+	<base>Service Control</base>
+        <trans>Kontroller alle services</trans>
+    </entry>
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Service kontrol</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+	<trans><![CDATA[ <p>Service kontrol kan aktivere eller deaktivere alle services<br /> Det kan også rette en services TCP port</p> <p><b>NB NB NB</b> Når du deaktiverer nogle services (for eksempel httpd) risikerer du at bringe systemet i en usikker tilstand.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACTIVATE</base>
+        <trans>Service (de)aktivering</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_enabled</base> 
+        <trans>Deaktivere</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_disabled</base> 
+        <trans>Aktivere</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_NAME</base>                     
+        <trans>Navn</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS</base>                     
+        <trans>Status</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_ACTION</base>                     
+        <trans>Aktivitet</trans>                      
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_ACTIVATE_SERVICE</base>               
+        <trans><![CDATA[ <p>Service status er rettet med succes.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>VALIDE</base>
+        <trans>Ændre</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_FORM_TCPPORT</base>
+        <trans>Skift TCP port på service</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_TCPPORT</base>
+        <trans>TCP port</trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_CHANGE</base>              
+        <trans><![CDATA[ <p>TCP port skiftet</p> <p>Service vil genstarte og bruge den nye TCP Port<br /> <b>NB NB NB</b> nogle service ignorerer denne parameters ! ]]></trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_NOCHANGE</base>
+        <trans>TCP port er identiske, Det er ikke nødvendigt at foretage yderligere.</trans>
+    </entry>
+    <entry>
+	<base>CANCEL</base>
+	<trans>Fortryd</trans>
+    </entry>
+    <entry>
+	<base>VALIDE</base>
+	<trans>OK</trans>
+    </entry>
+    <entry>
+        <base>ALERTdisabled</base>
+        <trans><![CDATA[ <b>ADVARSEL</b><br />Er du sikker på, at du ønsker at aktivere denne service til<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTenabled</base>
+        <trans><![CDATA[ <b>ADVARSEL</b><br />Er du sikker på at du ønsker at <b>deaktivere</b> denne service<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTTCP</base>
+        <trans><![CDATA[ Er du sikker på at du ønsker at ændre TCP port for denne service<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+	<base>ACTION_CANCEL_USER</base>
+	<trans>Aflyst af bruger</trans>
+    </entry>
+    <entry>
+        <base>ALERTprivate</base>
+        <trans><![CDATA[ <b>ADVARSEL</b><br />Er du sikker på at du ønsker at sætte denne service til  <b>privat adgang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTpublic</base>
+        <trans><![CDATA[ <b>ADVARSEL</b><br />Er du sikker på at du ønsker at sætte denne service til <b>offentlig adgang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTlocalhost</base>
+        <trans><![CDATA[ <b>ADVARSEL</b><br />Er du sikker på at du ønsker at sætte denne service til <b>kun lokal adgang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS</base>
+        <trans>Adgang</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_ACTION</base>
+        <trans>Kun Lokal/Privat/Offentlig Adgang</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_public</base> 
+        <trans>Offentlig</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_private</base> 
+        <trans>Privat</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_localhost</base>
+        <trans>Kun lokal</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACCESS</base>
+	<trans>Skift adgangs service</trans>
+    </entry>
+</lexicon>

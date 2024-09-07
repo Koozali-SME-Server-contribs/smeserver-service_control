@@ -1,0 +1,129 @@
+<lexicon lang="bg">
+    <entry>
+        <base>Configuration</base>
+        <trans>Конфигурация</trans>
+    </entry>
+    <entry>        
+	<base>Service Control</base>
+        <trans>Управление на всички услуги</trans>
+    </entry>
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Управление на услугите</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+	<trans><![CDATA[ <p>Управлението на услугите може активира и дезактивира всички услуги<br /> то може и да променя TCP порта на услуга</p> <p><b>ВНИМАВАЙТЕ</b> когато дезактивирате някои услуги (например, httpd) като така ще поставите системата в недостъпно състояние.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACTIVATE</base>
+        <trans>Дезактивиране на услуга</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_enabled</base> 
+        <trans>Изключи</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_disabled</base> 
+        <trans>Включи</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_NAME</base>                     
+        <trans>Име</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS</base>                     
+        <trans>Състояние</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_ACTION</base>                     
+        <trans>Действие</trans>                      
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_ACTIVATE_SERVICE</base>               
+        <trans><![CDATA[ <p>Състоянието на услугата бе успешно променено.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>VALIDE</base>
+        <trans>Промени</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_FORM_TCPPORT</base>
+        <trans>Промяна на TCP порта на услуга</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_TCPPORT</base>
+        <trans>TCP порт</trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_CHANGE</base>              
+        <trans><![CDATA[ <p>TCP порта бе променен успешно</p> <p>Услугата ще се рестартира с новия TCP порт<br /> <b>ВНИМАВАЙТЕ/b> някои услуги не вземат предвид този параметър! ]]></trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_NOCHANGE</base>
+        <trans>TCP порта е същият, няма да бъде извършено нищо.</trans>
+    </entry>
+    <entry>
+	<base>CANCEL</base>
+	<trans>Отказ</trans>
+    </entry>
+    <entry>
+	<base>VALIDE</base>
+	<trans>Да</trans>
+    </entry>
+    <entry>
+        <base>ALERTdisabled</base>
+        <trans><![CDATA[ <b>ВНИМАНИЕ</b><br />Сигурни ли сте, че искате да включите тази услуга<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTenabled</base>
+        <trans><![CDATA[ <b>BEWARE</b><br />Сигурни ли сте, че искате да <b>изключите</b> тази услуга<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTTCP</base>
+        <trans><![CDATA[ Сигурни ли сте, че искате да промените TCP порта на тази услуга<b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+	<base>ACTION_CANCEL_USER</base>
+	<trans>Прекъснато от потребителя</trans>
+    </entry>
+    <entry>
+        <base>ALERTprivate</base>
+        <trans><![CDATA[ <b>BEWARE</b><br />Сигурни ли сте, че искате да направите тази услуга <b>с локален достъп!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTpublic</base>
+        <trans><![CDATA[ <b>BEWARE</b><br />Сигурни ли сте, че искате да направите тази услуга <b>с публичен достъп!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTlocalhost</base>
+        <trans><![CDATA[ <b>BEWARE</b><br />Сигурни ли сте, че искате да направите тази услуга <b>достъпна само от сървъра!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS</base>
+        <trans>Достъп</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_ACTION</base>
+        <trans>само от сървъра/локален/публичен достъп</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_public</base> 
+        <trans>Публичен</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_private</base> 
+        <trans>Локален</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_localhost</base>
+        <trans>Само от сървъра</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACCESS</base>
+	<trans>Промяна на достъпа на услуга</trans>
+    </entry>
+</lexicon>

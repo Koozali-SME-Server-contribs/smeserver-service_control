@@ -1,0 +1,129 @@
+<lexicon lang="pt-br">
+    <entry>
+        <base>Configuration</base>
+        <trans>Configuração</trans>
+    </entry>
+    <entry>        
+	<base>Service Control</base>
+        <trans>Controlar todos serviços</trans>
+    </entry>
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Controle de Serviços</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+	<trans><![CDATA[ <p>O Controle de Serviços pode ativar ou desativar todos serviços<br /> Ele também pode modificar a porta TCP do serviço</p> <p><b>PRESTE BEM ATENÇÃO</b> quando desativando alguns serviços (por exemplo o HTTPd) você pode colocar seu sistema em um status instável ou não-usável.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACTIVATE</base>
+        <trans>(des)Ativação de Serviço</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_enabled</base> 
+        <trans>Desabilitar</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_disabled</base> 
+        <trans>Habilitar</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_NAME</base>                     
+        <trans>Nome</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS</base>                     
+        <trans>Status</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_ACTION</base>                     
+        <trans>Ação</trans>                      
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_ACTIVATE_SERVICE</base>               
+        <trans><![CDATA[ <p>Status do serviço atualizado com sucesso.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>VALIDE</base>
+        <trans>Alterar</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_FORM_TCPPORT</base>
+        <trans>Mudança da porta TCP de serviço</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_TCPPORT</base>
+        <trans>Porta TCP</trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_CHANGE</base>              
+        <trans><![CDATA[ <p>Portas TCP alteradas com sucesso</p> <p>O serviço irá reiniciar usando a nova porta TCP<br /> <b>PRESTE ATENÇÃO</b> porque alguns serviços ignoram esses parametros ! ]]></trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_NOCHANGE</base>
+        <trans>Portas TCP são iguais, nenhuma ação extra necessária.</trans>
+    </entry>
+    <entry>
+	<base>CANCEL</base>
+	<trans>Cancelar</trans>
+    </entry>
+    <entry>
+	<base>VALIDE</base>
+	<trans>OK</trans>
+    </entry>
+    <entry>
+        <base>ALERTdisabled</base>
+        <trans><![CDATA[ <b>ATENÇÃO</b><br />Você está certo de que deseja habilitar este serviço<b>???</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTenabled</base>
+        <trans><![CDATA[ <b>ATENÇÃO</b><br />Você está certo de que deseja <b>desabilitar</b> este serviço<b>???</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTTCP</base>
+        <trans><![CDATA[ Você está seguro que deseja mudar a porta TCP para este serviço<b>???</b> ]]></trans>
+    </entry>
+    <entry>
+	<base>ACTION_CANCEL_USER</base>
+	<trans>Cancelado pelo usuário</trans>
+    </entry>
+    <entry>
+        <base>ALERTprivate</base>
+        <trans><![CDATA[ <b>ATENÇÃO</b><br />Você está seguro de que deseja colocar esse serviço em <b>acesso privado???</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTpublic</base>
+        <trans><![CDATA[ <b>ATENÇÃO</b><br />Você está certo de que deseja colocar esse serviço para <b>acesso publico!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTlocalhost</base>
+        <trans><![CDATA[ <b>ATENÇÃO</b><br />Você está certo de que deseja colocar esse serviço para <b>acesso apenas do servidor!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS</base>
+        <trans>Acesso</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_ACTION</base>
+        <trans>Localhost/Privado/Acesso Público</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_public</base> 
+        <trans>Público</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_private</base> 
+        <trans>Privado</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_localhost</base>
+        <trans>Localhost</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACCESS</base>
+	<trans>mudar Acesso ao Serviço</trans>
+    </entry>
+</lexicon>

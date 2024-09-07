@@ -1,0 +1,129 @@
+<lexicon lang="nl">
+    <entry>
+        <base>Configuration</base>
+        <trans>Configuratie</trans>
+    </entry>
+    <entry>        
+	<base>Service Control</base>
+        <trans>Beheer all diensten</trans>
+    </entry>
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Dienst Beheer</trans>
+    </entry>
+    <entry>
+        <base>FIRST_PAGE_DESCRIPTION</base>
+	<trans><![CDATA[ <p>Service Control kan alle diensten activeren of deactiveren.<br /> Het kan ook TCP poorten van de dient aanpassen.</p> <p> <b> LET OP </b> het uitschakelen van sommige diensten (bijvoorbeeld httpd) kan het systeem in een onbruikbare staat brengen.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACTIVATE</base>
+        <trans>Dienst Activeren/Deactiveren</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_enabled</base> 
+        <trans>Deaktiveer</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS_disabled</base> 
+        <trans>Aktiveer</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_NAME</base>                     
+        <trans>Naam</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_STATUS</base>                     
+        <trans>Status</trans>                      
+    </entry>
+    <entry>
+        <base>SERVICE_ACTION</base>                     
+        <trans>Actie</trans>                      
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_ACTIVATE_SERVICE</base>               
+        <trans><![CDATA[ <p>Dienst status met succes gewijzigd.</p> ]]></trans>
+    </entry>
+    <entry>
+        <base>VALIDE</base>
+        <trans>Wijzig</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_FORM_TCPPORT</base>
+        <trans>TCP poort van dient wijzigen</trans>
+    </entry>
+
+    <entry>
+        <base>SERVICE_TCPPORT</base>
+        <trans>TCP poort</trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_CHANGE</base>              
+        <trans><![CDATA[ <p>De TCP poort is met succes gewijzigd.</p> <p>De dient zal herstarten met de gewijzigde TCP poort<br /> <b>LET OP</b> sommige diensten negeren deze instellingen! </p> ]]></trans>
+    </entry>
+    <entry>
+        <base>SUCCESSFULLY_TCPPORT_NOCHANGE</base>
+        <trans>TCP poort is gelijk. Geen verdere actie benodigd.</trans>
+    </entry>
+    <entry>
+	<base>CANCEL</base>
+	<trans>Annuleer</trans>
+    </entry>
+    <entry>
+	<base>VALIDE</base>
+	<trans>OK</trans>
+    </entry>
+    <entry>
+        <base>ALERTdisabled</base>
+        <trans><![CDATA[ <b>LET OP</b><br />Weet U zeker dat U deze dient wilt activeren <b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTenabled</base>
+        <trans><![CDATA[ <b>WAARSCHUWING</b><br />Weet U zeker dat U deze dienst wilt <b>uitschakelen</b> !!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTTCP</base>
+        <trans><![CDATA[ Weet U zeker dat U de TCP poort van deze dienst wilt wijzigen <b>!!!</b> ]]></trans>
+    </entry>
+    <entry>
+	<base>ACTION_CANCEL_USER</base>
+	<trans>Gestopt door gebruiker</trans>
+    </entry>
+    <entry>
+        <base>ALERTprivate</base>
+        <trans><![CDATA[ <b>WAARSCHUWING</b><br />Weet U zeker dat U deze dienst wilt instellen met <b>privé toegang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTpublic</base>
+        <trans><![CDATA[ <b>WAARSCHUWING</b><br />Weet U zeker dat U deze dienst wilt instellen met <b>publieke toegang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>ALERTlocalhost</base>
+        <trans><![CDATA[ <b>WAARSCHUWING</b><br />Weet U zeker dat U deze dienst wilt instellen met <b>localhost toegang!!!</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS</base>
+        <trans>Toegang</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_ACTION</base>
+        <trans>Localhost/Privé/Publieke Toegang</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_public</base> 
+        <trans>Publiekelijk</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_private</base> 
+        <trans>Privé </trans>
+    </entry>
+    <entry>
+        <base>SERVICE_ACCESS_localhost</base>
+        <trans>Localhost</trans>
+    </entry>
+    <entry>
+        <base>SERVICE_FORM_ACCESS</base>
+	<trans>Dienst Toegang Wijzigen</trans>
+    </entry>
+</lexicon>
