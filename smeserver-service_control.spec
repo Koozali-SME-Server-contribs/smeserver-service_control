@@ -1,6 +1,6 @@
 %define name smeserver-service_control
 %define version 2.2
-%define release 18
+%define release 19
 Summary: SME Server service control Panel
 Name: %{name}
 Version: %{version}
@@ -11,11 +11,14 @@ Group: SMEserver/addon
 Source: %{name}-%{version}.tar.xz
 BuildArchitectures: noarch
 BuildRoot: /var/tmp/%{name}-%{version}-buildroot
-BuildRequires: e-smith-devtools
-Requires: e-smith-release >= 9.0
+BuildRequires: smeserver-devtools
+Requires: smeserver-release >= 9.0
 AutoReqProv: no
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.2-19.sme
+- Fix e-smith references in smeserver-service_control [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.2-18.sme
 - Roll up patches and move to git repo [SME: 12338]
 
