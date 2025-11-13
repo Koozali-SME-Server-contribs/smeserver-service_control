@@ -36,7 +36,7 @@ panel_link("servicecontrol", "manager");
 ##service2adjust
 #--------------------------------------------------
 foreach my $event (qw( service-access 
-			smeserver-service_control-update'
+			smeserver-service_control-update
                         service-one))
     {
 #    safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/httpd-e-smith");
@@ -67,12 +67,12 @@ safe_symlink("/etc/e-smith/events/bootstrap-console-save/templates2expand", "roo
 #-------------------------------------------------
 
 foreach my $event (qw ( service-access
-			smeserver-service_control-update'
+			smeserver-service_control-update
                         service-one))
         {
             event_link("service-control", $event, "90");
         }
-foreach my $event (qw (service-expand smeserver-service_control-update'))
+foreach my $event (qw (service-expand smeserver-service_control-update))
         {
             event_link("update-ifcfg", $event, "10");
             safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/httpd-e-smith");

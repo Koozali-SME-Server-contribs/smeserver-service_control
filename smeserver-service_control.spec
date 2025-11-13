@@ -1,6 +1,6 @@
 %define name smeserver-service_control
 %define version 2.2
-%define release 19
+%define release 20
 Summary: SME Server service control Panel
 Name: %{name}
 Version: %{version}
@@ -16,6 +16,9 @@ Requires: smeserver-release >= 9.0
 AutoReqProv: no
 
 %changelog
+* Thu Nov 13 2025 root <root@koozali.org> 2.2-20.sme
+- fix typos in createlinks [SME: 12807]
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.2-19.sme
 - Fix e-smith references in smeserver-service_control [SME: 12732]
 
